@@ -20,4 +20,4 @@ Computer Science student passionate about:
 - LangExchange
 - SmartCheck (Hackathon project)
 
-📫 Contact: boujdariafatma@gmail.com
+Contact: boujdariafatma@gmail.com
